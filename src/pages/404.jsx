@@ -1,7 +1,5 @@
 import React, { useEffect } from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
-import { faFaceSadTear } from "@fortawesome/free-regular-svg-icons";
 
 import NavBar from "../components/common/navBar";
 import Logo from "../components/common/logo";
@@ -28,12 +26,12 @@ const Notfound = () => {
 					<div className="notfound-container">
 						<div className="notfound-message">
 							<div className="notfound-title">
-								Oops! <FontAwesomeIcon icon={faFaceSadTear} />
+								Ingeniero Trabajando! 
 							</div>
 							<div className="not-found-message">
 								Este proyecto esta en fase de desarrollo.
 								<br />
-								Puedes visitar el Repositorio  en la siguiente URL:
+								Puedes visitar el Repositorio  en la siguiente URL: <br/>
 								https://github.com/fernandoOS03/Proyecto_Barberia
 								
 							</div>

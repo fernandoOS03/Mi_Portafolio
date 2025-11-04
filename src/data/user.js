@@ -7,7 +7,6 @@ const INFO = {
   },
 
   socials: {
-    twitter: "https://twitter.com/",
     github: "https://github.com/fernandoOS03",
     linkedin: "https://www.linkedin.com/in/fernando-olivera-salazar-a77437307/",
     instagram: "https://www.instagram.com/fer.ols/",
@@ -22,10 +21,20 @@ const INFO = {
   about: {
     title: "Mi nombre es Fernando Olivera, vivo en Lima - Perú.",
     description:
-      "Estoy desarrollando mi carrera como Técnico en computación e Informática en el Instituo Cibertec, actualmente estoy cursando el 5to Ciclo y me siento orgulloso del progreso que he logrado hasta ahora. En un futuro cercano, me gustaría especializarme en el desarrollo de aplicaciones web y móviles, y seguir creciendo hasta convertirme en un referente en mi campo. ",
+      "Estoy desarrollando mi carrera como Técnico en computación e Informática en el Instituo Cibertec, actualmente estoy cursando el 5to Ciclo y me siento orgulloso del progreso que he logrado hasta ahora. En un futuro cercano, me gustaría especializarme en el desarrollo de aplicaciones web y servicios en la nube, y seguir creciendo hasta convertirme en un referente en el campo tecnológico. ",
   },
 
   projects: [
+      {
+      title: "App de Apuestas",
+      url_website: "null",
+      img_projecto: "/ciberbet.png",
+      description:
+        "Aplicación Mobile desarrollada en Android Estudio con Kotlin, Esta es una app simple que cuenta con dos roles, una de administrador y otra de cliente. Fue presentada en un proyecto de 5to ciclo junto algunos de mis compañeros.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos@0.0.3/src/kotlin/kotlin.png",
+      linkText: "Ver código en GitHub",
+      link: "https://github.com/fernandoOS03/app-mobile-ciberbet",
+    },
     {
       title: "Barberia",
       url_website: null,
@@ -49,14 +58,14 @@ const INFO = {
   ],
 
   experiences: [
-    {
+   /* {
       logoEmpresa: "/paino.png",
       title: "Software Engineer Intern",
       company: "Notaria Paino",
       date: "Agosto 2025 - Actualidad",
       description:
         "Realizo  procesos de web scraping en Python utilizando Playwright y Selenium para la extracción automatizada de datos; Ademas de automatizacion de tareas repetitivas y Gestión y optimización de bases de datos.",
-    },
+    },*/
     {
       logoEmpresa: "/iyf.jpg",
       title: "Voluntario",
